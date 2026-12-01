@@ -1,0 +1,11 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "account": "0xBCc72cC576B51A8dD84c28242cd16d1459949f5A",
+  "contract": "0x4510ebB5f9bd421b9e67579b3B0C41AA986FC4A4",
+  "deployTx": "0x8e9d607337e29c2e94bcf26dc4589821e1779a68554e788f37ad4df67ad4dc89",
+  "writeTx": "0x954033509b11cd22f1b504062b341a2768db37fddd02a29023188c1f95c3d699",
+  "noteAfterWrite": "updated note: first builder run",
+  "updates": "1",
+  "at": "2026-12-01T04:24:24.541Z"
+}

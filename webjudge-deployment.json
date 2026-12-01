@@ -1,0 +1,15 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "account": "0xBCc72cC576B51A8dD84c28242cd16d1459949f5A",
+  "contract": "0x51392756540BeFF5fA07AA656e77251Be1853B19",
+  "deployTx": "0x0d1c9c867d414bede7cb09f2e247473306164eb74a89b65af0d19c1aa9bd71e8",
+  "writeTx": "0xf97fa77af680954e46dc6259811eccc6d58c0fd9dbce09f10112f28473fea495",
+  "check": {
+    "url": "https://example.org",
+    "needle": "iana",
+    "found": true,
+    "checks": "1"
+  },
+  "at": "2026-12-01T04:26:19.068Z"
+}
