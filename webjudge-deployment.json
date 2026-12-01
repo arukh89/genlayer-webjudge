@@ -2,14 +2,24 @@
   "network": "studionet",
   "chainId": 61999,
   "account": "0xBCc72cC576B51A8dD84c28242cd16d1459949f5A",
-  "contract": "0x51392756540BeFF5fA07AA656e77251Be1853B19",
-  "deployTx": "0x0d1c9c867d414bede7cb09f2e247473306164eb74a89b65af0d19c1aa9bd71e8",
-  "writeTx": "0xf97fa77af680954e46dc6259811eccc6d58c0fd9dbce09f10112f28473fea495",
-  "check": {
+  "contract": "0xd858A65E2FC21BB489622e38303907A377CF9b38",
+  "deployTx": "0x864ea29727de0f3a852a71066bfbb5a2697f3aac8dfca1753c48cf89329e8aae",
+  "claimsCheck": {
+    "tx": "0x44173c275a39661b0e71aecdb1d6369f088fee966a9dfb43094b6d2cc0f01fdd",
+    "url": "https://example.org",
+    "needles": "iana|example|nonexistent-needle-xyz",
+    "mode": "majority",
+    "foundCount": "2",
+    "total": "3",
+    "bitmap": "3",
+    "verdict": true
+  },
+  "legacyCheck": {
+    "tx": "0xdd2de634abeb3ace5f7c1a77cc68570d7b4a289296a986b80e9bea3533cf401e",
     "url": "https://example.org",
     "needle": "iana",
     "found": true,
-    "checks": "1"
+    "checks": "2"
   },
-  "at": "2026-12-01T04:26:19.068Z"
+  "at": "2026-12-01T04:57:21.143Z"
 }
